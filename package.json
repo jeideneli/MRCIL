@@ -1,0 +1,51 @@
+{
+    "name": "mrcil-website",
+    "version": "1.0.0",
+    "description": "MRCIL - Malana Research Consult International website with modern design and mobile responsiveness",
+    "main": "index.html",
+    "scripts": {
+        "start": "python -m http.server 8000",
+        "serve": "npx serve .",
+        "dev": "live-server --port=8000",
+        "build": "echo 'Build process can be added here'",
+        "test": "echo 'Tests can be added here'"
+    },
+    "keywords": [
+        "research",
+        "consultancy",
+        "market-research",
+        "social-surveys",
+        "political-polls",
+        "monitoring-evaluation",
+        "east-africa",
+        "uganda",
+        "mrcil",
+        "website",
+        "responsive",
+        "professional",
+        "html5",
+        "css3",
+        "javascript"
+    ],
+    "author": "Malana Research Consult International (MRCIL)",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/mrcil/mrcil-website.git"
+    },
+    "bugs": {
+        "url": "https://github.com/mrcil/mrcil-website/issues"
+    },
+    "homepage": "https://mrcil.ug",
+    "devDependencies": {
+        "live-server": "^1.2.2"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead"
+    ]
+}
